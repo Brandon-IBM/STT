@@ -1,0 +1,18 @@
+export interface ResearchReference { id: string; title: string; url: string; status: string }
+export const researchReferences: ResearchReference[] = [
+  { id: 'RES-01', title: 'Quarterly Results', url: 'https://investors.statestreet.com/filings-and-reports/quarterly-results/default.aspx?utm_source=openai', status: 'Supplied; not checked' },
+  { id: 'RES-02', title: 'Technology and Operations', url: 'https://www.statestreet.com/us/en/about/our-story/2025-annual-report/technology-and-operations?utm_source=openai', status: 'Retrieved 2026-12-03; substantive text plus generic page-not-found notice' },
+  { id: 'RES-03', title: 'Annual Report 2025', url: 'https://www.statestreet.com/us/en/about/our-story/2025-annual-report?utm_source=openai', status: 'Supplied; not checked' },
+  { id: 'RES-04', title: 'Investment Services', url: 'https://www.statestreet.com/us/en/about/our-story/2025-annual-report/investment-services?utm_source=openai', status: 'Supplied; not checked' },
+  { id: 'RES-05', title: 'Annual report PDF, supplied page 7 anchor', url: 'https://www.statestreet.com/web/about/our-story/annual-report/documents/2025-annual-report.pdf?utm_source=openai#page=7', status: 'Supplied; not checked' },
+  { id: 'RES-06', title: 'Annual report PDF, supplied page 13 anchor', url: 'https://www.statestreet.com/web/about/our-story/annual-report/documents/2025-annual-report.pdf?utm_source=openai#page=13', status: 'Supplied; not checked' },
+  { id: 'RES-07', title: 'SEC filing, supplied earnings-release link', url: 'https://www.sec.gov/Archives/edgar/data/93751/000009375126000592/a3q26earningspressrelease.htm?utm_source=openai', status: 'Supplied; not checked' },
+  { id: 'RES-08', title: 'State Street Markets AI research article', url: 'https://globalmarkets.statestreet.com/research/portal/insights/article-html/fddad8c2-2cbe-4807-8e02-2b9af9abb07b?utm_source=openai', status: 'Supplied; not checked; October 12, 2026 description unverified' },
+  { id: 'RES-09', title: 'Annual report PDF, supplied page 46 anchor', url: 'https://www.statestreet.com/web/about/our-story/annual-report/documents/2025-annual-report.pdf?utm_source=openai#page=46', status: 'Supplied; not checked' },
+  { id: 'RES-10', title: 'Annual report PDF, supplied page 37 anchor', url: 'https://www.statestreet.com/web/about/our-story/annual-report/documents/2025-annual-report.pdf?utm_source=openai#page=37', status: 'Supplied; not checked' },
+  { id: 'RES-11', title: 'Artificial intelligence backed by real intelligence', url: 'https://www.statestreet.com/alpha/insights/artificial-intelligence?utm_source=openai', status: 'Retrieved 2026-12-03; substantive AI text plus generic page-not-found notice' },
+  { id: 'RES-12', title: 'Annual report PDF, supplied page 49 anchor', url: 'https://www.statestreet.com/web/about/our-story/annual-report/documents/2025-annual-report.pdf?utm_source=openai#page=49', status: 'Supplied; not checked' },
+  { id: 'RES-13', title: 'Generative AI Platform Manager job listing', url: 'https://statestreet.wd1.myworkdayjobs.com/eQuest/job/Burlington-Massachusetts/Generative-AI-Platform-Manager--Vice-President_R-793741?utm_source=openai', status: 'Supplied; not checked; not deployment evidence' },
+  { id: 'RES-14', title: 'FinOps for AI job listing', url: 'https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/FinOps-for-AI--Vice-President_R-797297-1?utm_source=openai', status: 'Supplied; not checked; not deployment evidence' },
+  { id: 'RES-15', title: 'Annual report PDF, supplied page 29 anchor', url: 'https://www.statestreet.com/web/about/our-story/annual-report/documents/2025-annual-report.pdf?utm_source=openai#page=29', status: 'Supplied; not checked' },
+];
